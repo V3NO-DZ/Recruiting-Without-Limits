@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { ArrowRight, Zap, TrendingUp, Users } from 'lucide-react';
 import { Button } from '../components/ui/button';
 import Header from '../components/Header';
@@ -7,7 +7,7 @@ import AIRecommender from '../components/AIRecommender';
 import CommunityCard from '../components/CommunityCard';
 
 const Index = () => {
-  const [currentSection, setCurrentSection] = useState('home');
+  const [, setCurrentSection] = useState('home');
 
   const handleNavigate = (section: string) => {
     setCurrentSection(section);
